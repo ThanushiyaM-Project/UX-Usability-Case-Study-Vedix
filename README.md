@@ -1,6 +1,8 @@
 # UX-Usability-Case-Study-Vedix
 UX usability analysis and redesign recommendations for an e-commerce platform
 
+A structured usability evaluation using HCI principles to identify UX issues and improve user experience.
+
 # UX Usability Analysis & Redesign – Vedix Website
 
 ## Overview
